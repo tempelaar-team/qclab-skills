@@ -22,7 +22,7 @@ Then tell it what you'd like to do, in your own words.
 
 Installing the skill makes it load automatically in every conversation, and it works more reliably than loading it by link.
 
-- **Claude app:** download [`qclab-assistant.zip`](https://github.com/tempelaar-team/qclab-skills/releases/latest/download/qclab-assistant.zip) from the latest release and add it under your skills in Claude's settings.
+- **Claude app:** download [`qclab-assistant.skill`](https://github.com/tempelaar-team/qclab-skills/releases/latest/download/qclab-assistant.skill) from the latest release and upload it under your skills in Claude's settings. (The same skill is also available there as [`qclab-assistant.zip`](https://github.com/tempelaar-team/qclab-skills/releases/latest/download/qclab-assistant.zip).)
 - **Claude Code:** copy the `qclab-assistant` folder into `~/.claude/skills/`.
 
 ## Requirements
